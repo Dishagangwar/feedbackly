@@ -26,6 +26,18 @@
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Verify that you are the device owner before exporting feedback.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Capture photos or videos of the issue you are reporting.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Record sound with a video of the issue.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Attach screenshots, photos or videos to your feedback.</string>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
